@@ -54,7 +54,7 @@ pipeline {
                 stage('Lint') {
                     steps {
                         echo '🔍 Running ESLint...'
-                        sh 'npm run lint || true'
+                        sh 'npm run lint'
                         echo '✅ Lint complete.'
                     }
                 }
